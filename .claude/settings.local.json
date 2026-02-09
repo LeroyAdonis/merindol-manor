@@ -1,0 +1,46 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_click",
+      "mcp__playwright__browser_take_screenshot",
+      "mcp__playwright__browser_close",
+      "Bash(npm run:*)",
+      "Bash(git add:*)",
+      "Bash(git log:*)",
+      "Bash(git status)",
+      "Bash(git diff:*)",
+      "Bash(git checkout:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(git pull:*)",
+      "Bash(npx eslint:*)",
+      "Bash(npx prettier:*)",
+      "WebSearch",
+      "Bash(dir:*)",
+      "Bash(npm run dev:*)",
+      "Bash(timeout:*)",
+      "Bash(curl:*)",
+      "Bash(for:*)",
+      "Bash(do echo \"=== Testing: /$page ===\")",
+      "Bash(done)",
+      "Bash(do echo:*)",
+      "Bash(npm run build)",
+      "Bash(npx -y playwright-cli:*)",
+      "Bash(npm install:*)",
+      "Bash(taskkill:*)",
+      "Bash(npx -y playwright codegen:*)",
+      "Bash(find:*)",
+      "Bash(powershell:*)",
+      "Bash(C:/Users/leroy/.claude/bin/bd.exe:*)",
+      "Bash(git init:*)"
+    ]
+  },
+  "enableAllProjectMcpServers": false,
+  "enabledMcpjsonServers": [
+    "context7",
+    "playwright"
+  ]
+}
